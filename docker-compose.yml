@@ -1,0 +1,16 @@
+version: '2'
+
+services:
+  stream10-php84-test:
+    image: 'local/stream10-php84'
+    ports:
+      - '81:80'
+    network_mode: "bridge"
+    environment:
+      MSMTP_TLS: "off"
+      MSMTP_AUTH: "off"
+      MSMTP_SERVER: "google.com"
+      MSMTP_PORT: "25"
+      MSMTP_HOSTNAME: "docker"
+    volumes:
+      - './BUILD/index-test.php:/var/www/html/index.php'
