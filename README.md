@@ -1,19 +1,12 @@
-### centos9-PHP83 ###
-### Interbase/firebird NENI podpora! ###
-### Neni pridane libxl nutne zbuildovat ###
+### Stream10-PHP84 ###
 
 Kontejner podporuje nasledujici promene
 Nastaveni pro SMTP
- - SSMTP_TLS: "NO"
- - SSMTP_SERVER: "10.1.1.122"
- - SSMTP_PORT: "25"
- - SSMTP_HOSTNAME: "localhost"
+- MSMTP_TLS: "off"
+- MSMTP_AUTH: "off"
+- MSMTP_SERVER: "google.com"
+- MSMTP_PORT: "25"
+- MSMTP_HOSTNAME: "docker"
  
 Nastaveni logovani Apache
  - APACHE_LOG_TO_FILE: true/false   true zapne logovani do /var/log/httpd/
-
-
-#DODELAT
-nahrada ssmtp - neni od EL8
-msodbc - pro php praci s mssql
-Percona-release - nevim jestli bude treba
